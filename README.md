@@ -4,7 +4,7 @@ Kullanılan Teknolojiler
 -CSS
 -JavaScript
 
-Preview
+#Preview
 
 ![screen](/assets/SCREEN.gif)
 
